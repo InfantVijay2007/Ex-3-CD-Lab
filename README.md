@@ -111,7 +111,7 @@ void yyerror(const char *s)
 
 ```
 # OUTPUT
-<img width="890" height="642" alt="Screenshot 2026-12-02 202917" src="https://github.com/user-attachments/assets/1d26ddd5-4d54-4018-b73e-ff3abc1c30b4" />
+<img width="955" height="615" alt="image" src="https://github.com/user-attachments/assets/439fd7ba-8005-4967-95e8-19272314b441" />
 
 # RESULT
 A YACC program to recognize a valid arithmetic expression that uses operator +,-,* and / is executed successfully and the output is verified.
